@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:48:47.717Z",
+  "generatedAt": "2026-12-12T23:23:38.555Z",
   "source": "github-api",
   "contributions": {
-    "total": 9798,
-    "commits": 6401,
+    "total": 9820,
+    "commits": 6411,
     "last365Days": [
       {
         "date": "2025-12-13",
@@ -1828,23 +1828,23 @@
       },
       {
         "date": "2026-12-12",
-        "count": 6,
+        "count": 28,
         "level": "FIRST_QUARTILE"
       }
     ]
   },
   "pullRequests": {
-    "authored": 3126,
-    "open": 894,
-    "closed": 2232,
-    "merged": 2063,
-    "closedUnmerged": 169,
+    "authored": 3136,
+    "open": 883,
+    "closed": 2253,
+    "merged": 2076,
+    "closedUnmerged": 177,
     "reviewed": 178
   },
   "issues": {
-    "authored": 420,
-    "open": 116,
-    "closed": 304
+    "authored": 422,
+    "open": 117,
+    "closed": 305
   },
   "repositories": {
     "total": 157
@@ -1853,19 +1853,19 @@
     "total": 0
   },
   "languages": {
-    "detectedCount": 13,
+    "detectedCount": 14,
     "top": [
       {
         "name": "TypeScript",
-        "bytes": 23864424
+        "bytes": 23981725
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 6146185
       },
       {
         "name": "PLpgSQL",
         "bytes": 6100451
-      },
-      {
-        "name": "JavaScript",
-        "bytes": 5605015
       },
       {
         "name": "Python",
@@ -1877,7 +1877,7 @@
       },
       {
         "name": "Shell",
-        "bytes": 282625
+        "bytes": 282929
       },
       {
         "name": "CSS",
@@ -1892,16 +1892,16 @@
         "bytes": 26655
       },
       {
+        "name": "Swift",
+        "bytes": 17831
+      },
+      {
         "name": "Astro",
         "bytes": 17821
       },
       {
         "name": "Dockerfile",
         "bytes": 3253
-      },
-      {
-        "name": "Ruby",
-        "bytes": 1800
       }
     ]
   }
