@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:04:25.285Z",
+  "generatedAt": "2026-12-20T07:54:37.389Z",
   "source": "github-api",
   "contributions": {
-    "total": 9944,
-    "commits": 6465,
+    "total": 10096,
+    "commits": 6555,
     "last365Days": [
       {
         "date": "2025-12-21",
@@ -1828,23 +1828,23 @@
       },
       {
         "date": "2026-12-20",
-        "count": 1,
-        "level": "FIRST_QUARTILE"
+        "count": 153,
+        "level": "THIRD_QUARTILE"
       }
     ]
   },
   "pullRequests": {
-    "authored": 3206,
-    "open": 911,
-    "closed": 2295,
-    "merged": 2118,
-    "closedUnmerged": 177,
-    "reviewed": 187
+    "authored": 3267,
+    "open": 917,
+    "closed": 2350,
+    "merged": 2167,
+    "closedUnmerged": 183,
+    "reviewed": 190
   },
   "issues": {
-    "authored": 422,
-    "open": 116,
-    "closed": 306
+    "authored": 423,
+    "open": 115,
+    "closed": 308
   },
   "repositories": {
     "total": 158
@@ -1857,15 +1857,15 @@
     "top": [
       {
         "name": "TypeScript",
-        "bytes": 24676694
+        "bytes": 25058334
       },
       {
         "name": "JavaScript",
-        "bytes": 6509281
+        "bytes": 6585525
       },
       {
         "name": "PLpgSQL",
-        "bytes": 6249802
+        "bytes": 6277762
       },
       {
         "name": "Python",
@@ -1873,15 +1873,15 @@
       },
       {
         "name": "HTML",
-        "bytes": 310026
+        "bytes": 362542
+      },
+      {
+        "name": "CSS",
+        "bytes": 289770
       },
       {
         "name": "Shell",
         "bytes": 282929
-      },
-      {
-        "name": "CSS",
-        "bytes": 273797
       },
       {
         "name": "Standard ML",
